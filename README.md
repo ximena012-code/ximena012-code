@@ -23,7 +23,7 @@ y dejo el código listo para brillar en entrevista.*
 
 <br/>
 
-## 🌷 Destacados con cariño
+## 🌷 Destacados
 
 <table>
   <tr>
