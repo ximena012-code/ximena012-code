@@ -4,8 +4,8 @@
 
 ### QA Automation · Frontend React
 
-*Construyo demos claras, automatizo con cariño  
-y dejo el código listo para brillar en entrevista.*
+*Me gusta cuidar el detalle: interfaces limpias,  
+flujos que se entienden y pruebas que dan tranquilidad.*
 
 <br/>
 
